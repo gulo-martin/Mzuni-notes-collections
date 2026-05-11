@@ -55,7 +55,7 @@ Refer to **SECURITY.md** for guidelines on reporting issues and maintaining repo
 
 ## 🌐 Connect
 
-- **Community Website**: [Digital commons website](https://test2-one-blush.vercel.app/)  
+- **Community Website**: [Digital commons website](https://mzuni-digital-library.vercel.app/)  
 - **Email**: martingulo28@gmail.com  
 
 ---
